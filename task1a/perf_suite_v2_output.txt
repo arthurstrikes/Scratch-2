@@ -1,0 +1,12 @@
+Code-path reference (BUILDPRO at zero MV) - for the Cowork engine-patch gate; not a closing figure (L77).
+terminal NAV 102.6775 | units 17613.330296 | NA 1,808,493.53 | check vs 102.6775: PASS
+
+Period         MA      N50    MS400    a N50  a MS400
+SI          +2.68    -4.07    +7.41    +6.75    -4.73
+CYTD        +5.30    -7.48    +7.28   +12.78    -1.98
+FYTD       +13.95    +8.26   +23.77    +5.69    -9.82
+SI ann      +2.85    -4.33    +7.90    +7.18    -5.05
+
+vol 14.79% | Sharpe -0.247 (Rf 6.50%) | maxDD -10.36% on 2026-03-23 | Calmar 0.275
+
+NO-FIN (whole book): NA 1,840,469.82 | units 17613.330296 | NAV 104.4930 | SI +4.49%
